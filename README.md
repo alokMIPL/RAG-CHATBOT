@@ -5,9 +5,9 @@ Retrieval-Augmented Generation or RAG is when you change the output of a Large L
 
 Here are the shortest possible notes on RAG, designed for quick revision.
 
-### RAG: Super-Short Notes
+### RAG:
 
-**1. What is it?**
+**1. What is RAG?**
 - **RAG = Retrieval-Augmented Generation.**
 - A framework that gives LLMs access to external data.
 
