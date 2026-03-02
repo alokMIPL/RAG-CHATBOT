@@ -12,9 +12,9 @@ Here are the shortest possible notes on RAG, designed for quick revision.
 - A framework that gives LLMs access to external data.
 
 **2. The Problem it Solves**
-- ❌ **Stale Data:** Knowledge is frozen in time.
-- ❌ **Hallucinations:** Makes things up.
-- ❌ **No Private Data:** Doesn't know your documents.
+-  **Stale Data:** Knowledge is frozen in time.
+-  **Hallucinations:** Makes things up.
+-  **No Private Data:** Doesn't know your documents.
 
 **3. The 3-Step Process**
 1.  **Retrieve:** Search a database for info relevant to the user's question.
@@ -22,10 +22,10 @@ Here are the shortest possible notes on RAG, designed for quick revision.
 3.  **Generate:** LLM reads the prompt + info and writes an answer.
 
 **4. Key Benefits**
-- ✅ **Accuracy:** Answers are grounded in facts.
-- ✅ **Up-to-date:** Refresh the database, refresh the knowledge.
-- ✅ **Trust:** Can show you the sources it used.
-- ✅ **Cost:** Cheaper than retraining the AI.
+-  **Accuracy:** Answers are grounded in facts.
+-  **Up-to-date:** Refresh the database, refresh the knowledge.
+-  **Trust:** Can show you the sources it used.
+-  **Cost:** Cheaper than retraining the AI.
 
 **5. RAG vs. Fine-Tuning (In one line)**
 - **RAG** = Gives the model **knowledge** (like an open book).
