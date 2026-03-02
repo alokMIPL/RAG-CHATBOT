@@ -27,11 +27,6 @@ Here are the shortest possible notes on RAG, designed for quick revision.
 -  **Trust:** Can show you the sources it used.
 -  **Cost:** Cheaper than retraining the AI.
 
-**5. RAG vs. Fine-Tuning (In one line)**
-- **RAG** = Gives the model **knowledge** (like an open book).
-- **Fine-Tuning** = Teaches the model a **skill or style** (like an internship).
-
-
 3. Prerequisites
 4. Vector Embeddings
 5. DataStax Vector Database
