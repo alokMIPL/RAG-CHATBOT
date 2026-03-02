@@ -27,8 +27,8 @@ Here are the shortest possible notes on RAG, designed for quick revision.
 -  **Trust:** Can show you the sources it used.
 -  **Cost:** Cheaper than retraining the AI.
 
-3. Prerequisites
-4. Vector Embeddings
-5. DataStax Vector Database
-6. OpenAI
-7. F1 RAG Chatbot!
+
+3. Vector Embeddings
+4. DataStax Vector Database
+5. OpenAI
+6. F1 RAG Chatbot!
